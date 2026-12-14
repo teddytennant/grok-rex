@@ -1,0 +1,15 @@
+{
+  "name": "rex",
+  "version": "0.1.0",
+  "description": "Drive Rex from Grok: sessions, tabs, split panes, run commands, read other panes",
+  "author": {
+    "name": "Teddy Tennant"
+  },
+  "homepage": "https://github.com/teddytennant/grok-rex",
+  "keywords": [
+    "rex",
+    "terminal",
+    "panes"
+  ],
+  "license": "MIT"
+}

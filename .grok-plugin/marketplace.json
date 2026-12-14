@@ -1,0 +1,14 @@
+{
+  "name": "grok-rex",
+  "description": "Rex terminal integration for Grok Build",
+  "owner": { "name": "Teddy Tennant" },
+  "plugins": [
+    {
+      "name": "rex",
+      "description": "Drive Rex from Grok: sessions, tabs, split panes, run commands, read other panes",
+      "category": "productivity",
+      "version": "0.1.0",
+      "source": { "type": "local", "path": "./plugins/rex" }
+    }
+  ]
+}

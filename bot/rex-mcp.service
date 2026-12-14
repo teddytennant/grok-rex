@@ -1,0 +1,13 @@
+[Unit]
+Description=Rex MCP server for Grok Bot
+After=network-online.target
+
+[Service]
+ExecStart=/run/current-system/sw/bin/python3 /home/nixos/all-my-repos/devtools/grok-rex/bot/rex_mcp.py
+Environment=PATH=/usr/local/bin:/run/current-system/sw/bin:/home/nixos/.nix-profile/bin
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
